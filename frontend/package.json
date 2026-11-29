@@ -1,0 +1,25 @@
+{
+  "name": "pricescope-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "better-auth": "^1.1.21",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.475.0",
+    "next": "16.4.6",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "tailwind-merge": "^3.0.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.0.7",
+    "postcss": "^8.5.2",
+    "tailwindcss": "^4.0.7"
+  }
+}
